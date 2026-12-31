@@ -1,0 +1,17 @@
+:root { --ink:#12343b; --bg:#f3f7f6; --card:#fff; --ticket:#ffd447; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:"Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+nav { display:flex; justify-content:space-between; gap:1rem; padding:1rem; background:var(--ink); color:#fff; }
+nav a { color:#fff; margin-right:.75rem; }
+main { max-width:40rem; margin:auto; padding:1rem; }
+.row { display:flex; justify-content:space-between; gap:1rem; padding:1rem 0; border-bottom:1px solid #b8cbc8; color:inherit; text-decoration:none; }
+form { display:grid; gap:.75rem; margin:1.5rem 0; }
+input, button { font:inherit; padding:.6rem .8rem; border:1px solid var(--ink); border-radius:4px; }
+label input { display:block; width:100%; }
+button { background:var(--ink); color:#fff; cursor:pointer; }
+button:disabled { opacity:.5; }
+.error { color:#a11; }
+.crowd.Low { color:#17692f; } .crowd.Medium { color:#8a5a00; } .crowd.High { color:#a11; }
+.ticket { text-align:center; background:var(--ticket); padding:2rem 1rem; border:3px dashed var(--ink); }
+.ticket.serving { background:#8be0a4; }
+.token { font-size:6rem; font-weight:800; line-height:1.1; }
